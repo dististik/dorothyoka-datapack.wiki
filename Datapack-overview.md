@@ -1,3 +1,10 @@
+This page acts as an overview for how the general structure of the datapack for Dorothy's MC Expansion.
+
+### Table of Contents
+
+* [Version Numbers](https://github.com/dististik/dorothyoka-datapack/wiki/Datapack-overview#version-numbers)
+* [Namspaces](https://github.com/dististik/dorothyoka-datapack/wiki/Datapack-overview#namespaces)
+
 ## Version Numbers
 
 Version numbers for our releases do not follow semantic versioning guidelines due to the nature of how the pack is updated. For an easier time of understanding, this is how update versions are handled:
