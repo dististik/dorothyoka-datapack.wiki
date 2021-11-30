@@ -13,13 +13,13 @@ Version numbers for our releases do not follow semantic versioning guidelines du
 
 * __0.xy__ - Minecraft 1.15: Buzzy Bees
 * __1.xy__ - Minecraft 1.16: Nether Update
-* __2.xy__ - Minecraft 1.17: Caves and Cliffs
+* __2.xy__ - Minecraft 1.17 & 1.18: Caves and Cliffs
 
 2. Each minor update number is composed of two parts appended together without a character separating the two -- a numerical character (or x) and an alphabetical character (or y).
 
-x is incremented each time a gameplay change is made, such as a new crafting recipe, new advancements, or new or altered loot tables. It is reset to 0 on a major update.
+x is incremented each time a major gameplay change is made, such as a new crafting recipe, new advancements, or new or altered loot tables. It is reset to 0 on a major update.
 
-y is incremented each bug fix which includes anything from adjusting crafting recipes, implementing an intended gameplay change properly, or fixing otherwise unintended changes. It is reset and removed any time x changes.
+y is incremented each minor adjustment which includes anything from adjusting crafting recipes, implementing an intended gameplay change properly, or fixing otherwise unintended changes. It is reset and removed any time x changes.
 
 Versions will never count backwards, even in the case of reverting changes.
 
