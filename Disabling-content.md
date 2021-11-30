@@ -41,3 +41,5 @@ To avoid crafting recipe conflicts (since technically the game still supports th
 |#      02|minecraft:gold_ingot_from_smelting_raw_gold|
 |#      03|minecraft:iron_ingot_from_blasting_raw_iron|
 |#      04|minecraft:iron_ingot_from_smelting_raw_iron|
+|#      10|minecraft:raw_gold|
+|#      11|minecraft:raw_gold_block|
